@@ -1,11 +1,61 @@
-This repository contains a collection of practical exercises developed during the Machine Learning course at the Polytechnic University of Valencia (UPV).
-Each notebook explores a different algorithm or concept of supervised and unsupervised learning.
+# Machine Learning – Algorithms and Practical Applications
 
-#	Topic	Description
-2	Tokens	Preprocessing and tokenization of text data.
-3	PCA (Principal Component Analysis)	Dimensionality reduction using eigenvalues and explained variance.
-4	Gradient Descent	Implementation of gradient descent for optimization and cost minimization.
-5	Naive Bayes	Probabilistic classification using Bayes’ theorem and feature independence.
-6	Linear Regression	Predictive modeling and line fitting using least squares.
-7	Decision Tree	Classification and regression using Gini impurity and information gain.
-8	SVM (Support Vector Machine)	Separation of classes using hyperplanes and margin maximization.
+A collection of practical Machine Learning exercises developed as part of my Industrial Computing and Robotics Engineering degree at Universitat Politècnica de València (UPV).
+
+## Overview
+
+This repository contains implementations and experiments with different Machine Learning algorithms, covering supervised learning, unsupervised learning, dimensionality reduction and natural language processing.
+
+The objective is to understand how different algorithms work, apply them to datasets and explore their performance through practical exercises.
+
+## Topics Covered
+
+### Supervised Learning
+- Linear Regression
+- Naive Bayes
+- Decision Trees
+- Support Vector Machines (SVM)
+
+### Unsupervised Learning and Dimensionality Reduction
+- Principal Component Analysis (PCA)
+
+### Optimization
+- Gradient Descent
+
+### Natural Language Processing
+- Text preprocessing
+- Tokenization
+- Basic text analysis
+
+## Technologies
+
+- Python
+- Jupyter Notebook
+- Scikit-learn
+- NumPy
+- Pandas
+- Matplotlib
+
+## Repository Structure
+
+The repository is organized into Jupyter notebooks, datasets and supporting materials for the different practical exercises.
+
+## Learning Objectives
+
+Through these exercises, I explored:
+
+- Fundamental Machine Learning algorithms.
+- Data preprocessing and feature analysis.
+- Model training and evaluation.
+- Optimization techniques.
+- Dimensionality reduction.
+- Basic Natural Language Processing.
+
+## Author
+
+**Nikos Loizou**
+
+Industrial Computing and Robotics Engineering Student  
+Universitat Politècnica de València (UPV)
+
+GitHub: [NotNikoz](https://github.com/NotNikoz)
